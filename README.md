@@ -1,1 +1,1 @@
-# hangman pytho
+# hangman python
